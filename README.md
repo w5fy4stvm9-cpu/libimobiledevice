@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [libimobiledevice](https://github.com/libimobiledevice) project's [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original LGPL-2.1 license is kept unchanged.
+
 # libimobiledevice
 
 *A library to communicate with services on iOS devices using native protocols.*
